@@ -66,3 +66,8 @@ Niema's toolkit for playing with files from Final Fantasy VII (PC and Switch). C
 * **[tmd_info.py](tmd_info.py)**
     * *Read the information of a TMD file*
     * Usage: `python3 tmd_info.py <input_tmd_file>`
+
+# Projects Using PyFF7
+* [7th Heaven NX](https://github.com/ppkantorski/7th-Heaven-NX)
+* [OpenVIII_CPP_WIP](https://github.com/Sebanisu/OpenVIII_CPP_WIP)
+* [Terraform](https://github.com/maciej-trebacz/ff7-terraform-cli)
